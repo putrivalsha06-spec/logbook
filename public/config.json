@@ -1,0 +1,1667 @@
+{
+  "name": "LogBook",
+  "timezone": "Asia/Jakarta",
+  "headOfficeEmail": "",
+  "categories": [
+    "In Proses",
+    "Out Proses",
+    "Surrender Polis",
+    "Follow-up Kantor Pusat",
+    "Pending SKD",
+    "Pending Finansial"
+  ],
+  "statuses": [
+    "Berjalan",
+    "Tertunda",
+    "Selesai"
+  ],
+  "pics": [
+    {
+      "id": "p3",
+      "name": "Amelia Sari",
+      "email": "amelia@example.test"
+    },
+    {
+      "id": "p4",
+      "name": "Dimas Wijaya",
+      "email": "dimas@example.test"
+    },
+    {
+      "id": "p1",
+      "name": "Nadia Putri",
+      "email": "nadia@example.test"
+    },
+    {
+      "id": "p2",
+      "name": "Rizky Pratama",
+      "email": "rizky@example.test"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Verifikasi pengajuan polis baru",
+      "category": "In Proses",
+      "details": "",
+      "status": "Berjalan",
+      "progress": 75,
+      "start": "2026-11-29",
+      "progress_date": "2026-12-05",
+      "finish": null,
+      "updated": "2026-12-05T08:00:00.000Z",
+      "picIds": [
+        "p2"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Pengiriman dokumen polis",
+      "category": "Out Proses",
+      "details": "",
+      "status": "Berjalan",
+      "progress": 60,
+      "start": "2026-11-30",
+      "progress_date": "2026-12-05",
+      "finish": null,
+      "updated": "2026-12-05T07:00:00.000Z",
+      "picIds": [
+        "p2"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Surrender polis atas nama Budi S.",
+      "category": "Surrender Polis",
+      "details": "",
+      "status": "Berjalan",
+      "progress": 40,
+      "start": "2026-11-30",
+      "progress_date": "2026-12-05",
+      "finish": null,
+      "updated": "2026-12-05T06:00:00.000Z",
+      "picIds": [
+        "p2"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Konfirmasi pencairan ke kantor pusat",
+      "category": "Follow-up Kantor Pusat",
+      "details": "",
+      "status": "Tertunda",
+      "progress": 55,
+      "start": "2026-11-29",
+      "progress_date": "2026-12-04",
+      "finish": null,
+      "updated": "2026-12-04T05:00:00.000Z",
+      "picIds": [
+        "p3"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Kelengkapan dokumen SKD",
+      "category": "Pending SKD",
+      "details": "",
+      "status": "Tertunda",
+      "progress": 25,
+      "start": "2026-12-01",
+      "progress_date": "2026-12-04",
+      "finish": null,
+      "updated": "2026-12-04T04:00:00.000Z",
+      "picIds": [
+        "p1"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Rekonsiliasi pembayaran premi",
+      "category": "Pending Finansial",
+      "details": "",
+      "status": "Berjalan",
+      "progress": 80,
+      "start": "2026-11-30",
+      "progress_date": "2026-12-04",
+      "finish": null,
+      "updated": "2026-12-04T03:00:00.000Z",
+      "picIds": [
+        "p3"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Penerbitan surat keterangan",
+      "category": "In Proses",
+      "details": "",
+      "status": "Selesai",
+      "progress": 100,
+      "start": "2026-11-29",
+      "progress_date": "2026-11-30",
+      "finish": "2026-11-30",
+      "updated": "2026-11-30T02:00:00.000Z",
+      "picIds": [
+        "p4"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Distribusi dokumen cabang",
+      "category": "Out Proses",
+      "details": "",
+      "status": "Selesai",
+      "progress": 100,
+      "start": "2026-12-02",
+      "progress_date": "2026-12-03",
+      "finish": "2026-12-03",
+      "updated": "2026-12-03T01:00:00.000Z",
+      "picIds": [
+        "p1"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[UJI-IN-01] Verifikasi pengajuan polis baru",
+      "category": "In Proses",
+      "details": "Cek formulir pengajuan, KTP, dan bukti setoran premi awal untuk berkas POL-UJI-101.",
+      "status": "Berjalan",
+      "progress": 65,
+      "start": "2026-11-28",
+      "progress_date": "2026-12-03",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.419Z",
+      "picIds": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[UJI-IN-02] Pemeriksaan perubahan data pemegang polis",
+      "category": "In Proses",
+      "details": "Validasi perubahan alamat korespondensi untuk polis POL-UJI-102.",
+      "status": "Tertunda",
+      "progress": 35,
+      "start": "2026-11-27",
+      "progress_date": "2026-12-02",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.429Z",
+      "picIds": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "[UJI-IN-03] Validasi pengajuan perubahan penerima manfaat",
+      "category": "In Proses",
+      "details": "Periksa formulir dan lampiran untuk polis POL-UJI-103 serta catat persetujuannya.",
+      "status": "Selesai",
+      "progress": 100,
+      "start": "2026-11-26",
+      "progress_date": "2026-12-01",
+      "finish": "2026-12-02",
+      "updated": "2026-12-05T04:44:54.440Z",
+      "picIds": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "[UJI-OUT-01] Distribusi dokumen polis ke cabang Bandung",
+      "category": "Out Proses",
+      "details": "Siapkan daftar kirim dan kemas delapan dokumen pada batch KIR-UJI-201.",
+      "status": "Berjalan",
+      "progress": 65,
+      "start": "2026-11-27",
+      "progress_date": "2026-12-02",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.453Z",
+      "picIds": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "[UJI-OUT-02] Pengiriman surat perubahan manfaat",
+      "category": "Out Proses",
+      "details": "Kirim surat untuk polis POL-UJI-202 ke alamat korespondensi yang tercatat.",
+      "status": "Tertunda",
+      "progress": 35,
+      "start": "2026-11-26",
+      "progress_date": "2026-12-01",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.462Z",
+      "picIds": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "[UJI-OUT-03] Serah terima bundel polis ke cabang Semarang",
+      "category": "Out Proses",
+      "details": "Distribusikan enam dokumen pada batch KIR-UJI-203 dan simpan bukti penerimaan.",
+      "status": "Selesai",
+      "progress": 100,
+      "start": "2026-11-25",
+      "progress_date": "2026-11-30",
+      "finish": "2026-12-01",
+      "updated": "2026-12-05T04:44:54.472Z",
+      "picIds": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "[UJI-SUR-01] Verifikasi berkas surrender polis",
+      "category": "Surrender Polis",
+      "details": "Cek formulir, identitas, dan rekening tujuan untuk polis POL-UJI-301.",
+      "status": "Berjalan",
+      "progress": 65,
+      "start": "2026-11-26",
+      "progress_date": "2026-12-01",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.481Z",
+      "picIds": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "[UJI-SUR-02] Kelengkapan rekening pencairan surrender",
+      "category": "Surrender Polis",
+      "details": "Tindak lanjuti perbedaan data rekening pada pengajuan POL-UJI-302.",
+      "status": "Tertunda",
+      "progress": 35,
+      "start": "2026-11-25",
+      "progress_date": "2026-11-30",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.491Z",
+      "picIds": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "[UJI-SUR-03] Penyelesaian pencairan surrender",
+      "category": "Surrender Polis",
+      "details": "Konfirmasi hasil pencairan dan arsipkan bukti untuk polis POL-UJI-303.",
+      "status": "Selesai",
+      "progress": 100,
+      "start": "2026-11-24",
+      "progress_date": "2026-11-29",
+      "finish": "2026-11-30",
+      "updated": "2026-12-05T04:44:54.500Z",
+      "picIds": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "[UJI-PST-01] Konfirmasi jadwal penerbitan polis",
+      "category": "Follow-up Kantor Pusat",
+      "details": "Minta jadwal penerbitan batch POL-UJI-401 kepada tim operasional pusat.",
+      "status": "Berjalan",
+      "progress": 65,
+      "start": "2026-11-25",
+      "progress_date": "2026-11-30",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.511Z",
+      "picIds": [
+        "p4",
+        "p1"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "[UJI-PST-02] Eskalasi persetujuan koreksi data polis",
+      "category": "Follow-up Kantor Pusat",
+      "details": "Minta tinjauan atas koreksi data POL-UJI-402 pada tiket PUS-UJI-402.",
+      "status": "Tertunda",
+      "progress": 35,
+      "start": "2026-11-24",
+      "progress_date": "2026-11-29",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.523Z",
+      "picIds": [
+        "p4",
+        "p1"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "[UJI-PST-03] Konfirmasi keputusan koreksi premi",
+      "category": "Follow-up Kantor Pusat",
+      "details": "Catat keputusan pusat atas perhitungan ulang premi pada tiket PUS-UJI-403.",
+      "status": "Selesai",
+      "progress": 100,
+      "start": "2026-11-23",
+      "progress_date": "2026-11-28",
+      "finish": "2026-11-29",
+      "updated": "2026-12-05T04:44:54.537Z",
+      "picIds": [
+        "p4",
+        "p1"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "[UJI-SKD-01] Verifikasi lampiran berkas SKD",
+      "category": "Pending SKD",
+      "details": "Periksa daftar dokumen dan tanda tangan untuk pengajuan SKD-UJI-501.",
+      "status": "Berjalan",
+      "progress": 65,
+      "start": "2026-11-24",
+      "progress_date": "2026-11-29",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.545Z",
+      "picIds": [
+        "p1",
+        "p3"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "[UJI-SKD-02] Menunggu dokumen pendukung SKD",
+      "category": "Pending SKD",
+      "details": "Lengkapi lampiran yang masih kurang pada pengajuan SKD-UJI-502.",
+      "status": "Tertunda",
+      "progress": 35,
+      "start": "2026-11-23",
+      "progress_date": "2026-11-28",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.555Z",
+      "picIds": [
+        "p1",
+        "p3"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "[UJI-SKD-03] Penutupan pending dokumen SKD",
+      "category": "Pending SKD",
+      "details": "Validasi dan arsipkan dokumen pelengkap pengajuan SKD-UJI-503.",
+      "status": "Selesai",
+      "progress": 100,
+      "start": "2026-11-22",
+      "progress_date": "2026-11-27",
+      "finish": "2026-11-28",
+      "updated": "2026-12-05T04:44:54.566Z",
+      "picIds": [
+        "p1",
+        "p3"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "[UJI-KEU-01] Rekonsiliasi setoran premi cabang",
+      "category": "Pending Finansial",
+      "details": "Cocokkan mutasi rekening dengan daftar setoran batch KEU-UJI-601.",
+      "status": "Berjalan",
+      "progress": 65,
+      "start": "2026-11-23",
+      "progress_date": "2026-11-28",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.578Z",
+      "picIds": [
+        "p1",
+        "p3"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "[UJI-KEU-02] Penelusuran selisih pembayaran premi",
+      "category": "Pending Finansial",
+      "details": "Selidiki selisih simulasi Rp250.000 pada referensi KEU-UJI-602.",
+      "status": "Tertunda",
+      "progress": 35,
+      "start": "2026-11-22",
+      "progress_date": "2026-11-27",
+      "finish": null,
+      "updated": "2026-12-05T04:44:54.587Z",
+      "picIds": [
+        "p1",
+        "p3"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "[UJI-KEU-03] Penutupan rekonsiliasi transfer premi",
+      "category": "Pending Finansial",
+      "details": "Validasi koreksi pembukuan dan selesaikan batch KEU-UJI-603.",
+      "status": "Selesai",
+      "progress": 100,
+      "start": "2026-11-21",
+      "progress_date": "2026-11-26",
+      "finish": "2026-11-27",
+      "updated": "2026-12-05T04:44:54.596Z",
+      "picIds": [
+        "p1",
+        "p3"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "data Nasabah",
+      "category": "In Proses",
+      "details": "Nasabah ini belum payment polish",
+      "status": "Berjalan",
+      "progress": 50,
+      "start": "2026-11-30",
+      "progress_date": "2026-12-02",
+      "finish": null,
+      "updated": "2026-12-05T04:50:48.477Z",
+      "picIds": [
+        "p3"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "fa2035f6-72db-4f2d-913e-4487d0b4a7d4",
+      "task_id": 1,
+      "type": "Progres",
+      "note": "Dokumen telah diverifikasi. Menunggu pengecekan akhir.",
+      "date": "2026-12-05",
+      "author": "Rizky Pratama",
+      "status": "Berjalan",
+      "progress": 75,
+      "created": "2026-12-05T08:00:00.000Z",
+      "mail": null
+    },
+    {
+      "id": "5a8b195c-b7c8-4d27-b9bf-054c21d5dda1",
+      "task_id": 2,
+      "type": "Progres",
+      "note": "Dokumen siap dikirim ke cabang.",
+      "date": "2026-12-05",
+      "author": "Rizky Pratama",
+      "status": "Berjalan",
+      "progress": 60,
+      "created": "2026-12-05T07:00:00.000Z",
+      "mail": null
+    },
+    {
+      "id": "a77e549b-8979-4bb2-b3ea-73fb12da4a41",
+      "task_id": 3,
+      "type": "Progres",
+      "note": "Formulir surrender telah diperiksa.",
+      "date": "2026-12-05",
+      "author": "Rizky Pratama",
+      "status": "Berjalan",
+      "progress": 40,
+      "created": "2026-12-05T06:00:00.000Z",
+      "mail": null
+    },
+    {
+      "id": "7677c0fc-cf6c-4885-96d7-4c9fce2348bf",
+      "task_id": 4,
+      "type": "Progres",
+      "note": "Menunggu konfirmasi jadwal pencairan.",
+      "date": "2026-12-04",
+      "author": "Amelia Sari",
+      "status": "Tertunda",
+      "progress": 55,
+      "created": "2026-12-04T05:00:00.000Z",
+      "mail": null
+    },
+    {
+      "id": "582c13bc-1f5a-42f8-809b-276f2222fc6d",
+      "task_id": 5,
+      "type": "Progres",
+      "note": "Menunggu dokumen pendukung dari nasabah.",
+      "date": "2026-12-04",
+      "author": "Nadia Putri",
+      "status": "Tertunda",
+      "progress": 25,
+      "created": "2026-12-04T04:00:00.000Z",
+      "mail": null
+    },
+    {
+      "id": "08b34b73-5e6d-420c-98b3-b1880e0bdad7",
+      "task_id": 6,
+      "type": "Progres",
+      "note": "Selisih pembayaran sedang diperiksa.",
+      "date": "2026-12-04",
+      "author": "Amelia Sari",
+      "status": "Berjalan",
+      "progress": 80,
+      "created": "2026-12-04T03:00:00.000Z",
+      "mail": null
+    },
+    {
+      "id": "20bd2161-b8e5-49d5-b76d-095b7c079b7c",
+      "task_id": 7,
+      "type": "Progres",
+      "note": "Surat keterangan telah diterbitkan.",
+      "date": "2026-11-30",
+      "author": "Dimas Wijaya",
+      "status": "Selesai",
+      "progress": 100,
+      "created": "2026-11-30T02:00:00.000Z",
+      "mail": null
+    },
+    {
+      "id": "be27a94f-472c-4b86-8822-1d1270e47780",
+      "task_id": 8,
+      "type": "Progres",
+      "note": "Cabang telah menerima dokumen.",
+      "date": "2026-12-03",
+      "author": "Nadia Putri",
+      "status": "Selesai",
+      "progress": 100,
+      "created": "2026-12-03T01:00:00.000Z",
+      "mail": null
+    },
+    {
+      "id": "b7f798d9-5b6f-44f0-9c10-ee5cf3b30025",
+      "task_id": 9,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-29",
+      "author": "Lintang Maulida",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.412Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-009] Progres - [UJI-IN-01] Verifikasi pengajuan polis baru",
+        "body": "[UJI-IN-01] Verifikasi pengajuan polis baru\nKategori: In Proses\nPembaruan: Progres oleh Lintang Maulida\nTanggal: 2026-11-29\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "65cd08e0-9ebc-4457-879e-4d174da1865c",
+      "task_id": 9,
+      "type": "Instruksi",
+      "note": "Cocokkan nama pada bukti setoran dengan formulir sebelum persetujuan.",
+      "date": "2026-11-30",
+      "author": "Lintang Maulida",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.417Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-009] Instruksi - [UJI-IN-01] Verifikasi pengajuan polis baru",
+        "body": "[UJI-IN-01] Verifikasi pengajuan polis baru\nKategori: In Proses\nPembaruan: Instruksi oleh Lintang Maulida\nTanggal: 2026-11-30\nStatus: Berjalan (15%)\nCocokkan nama pada bukti setoran dengan formulir sebelum persetujuan."
+      }
+    },
+    {
+      "id": "8bb081bf-20e8-4c7a-9eb3-ca6b6fb24871",
+      "task_id": 9,
+      "type": "Progres",
+      "note": "Formulir dan identitas sesuai. Pemeriksaan bukti setoran masih berlangsung.",
+      "date": "2026-12-03",
+      "author": "Bagas Wicaksono",
+      "status": "Berjalan",
+      "progress": 65,
+      "created": "2026-12-05T04:44:54.419Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-009] Progres - [UJI-IN-01] Verifikasi pengajuan polis baru",
+        "body": "[UJI-IN-01] Verifikasi pengajuan polis baru\nKategori: In Proses\nPembaruan: Progres oleh Bagas Wicaksono\nTanggal: 2026-12-03\nStatus: Berjalan (65%)\nFormulir dan identitas sesuai. Pemeriksaan bukti setoran masih berlangsung."
+      }
+    },
+    {
+      "id": "fe25c95b-e703-4887-a3e7-3254e0ee13bc",
+      "task_id": 10,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-28",
+      "author": "Lintang Maulida",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.424Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-010] Progres - [UJI-IN-02] Pemeriksaan perubahan data pemegang polis",
+        "body": "[UJI-IN-02] Pemeriksaan perubahan data pemegang polis\nKategori: In Proses\nPembaruan: Progres oleh Lintang Maulida\nTanggal: 2026-11-28\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "64c879be-61ed-4cf8-8369-95e375414754",
+      "task_id": 10,
+      "type": "Instruksi",
+      "note": "Minta dokumen pendukung dan catat kembali saat berkas lengkap.",
+      "date": "2026-11-29",
+      "author": "Lintang Maulida",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.427Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-010] Instruksi - [UJI-IN-02] Pemeriksaan perubahan data pemegang polis",
+        "body": "[UJI-IN-02] Pemeriksaan perubahan data pemegang polis\nKategori: In Proses\nPembaruan: Instruksi oleh Lintang Maulida\nTanggal: 2026-11-29\nStatus: Berjalan (15%)\nMinta dokumen pendukung dan catat kembali saat berkas lengkap."
+      }
+    },
+    {
+      "id": "d0a2daad-11c7-46af-8478-d12d01b329da",
+      "task_id": 10,
+      "type": "Progres",
+      "note": "Formulir diterima. Proses tertunda karena bukti alamat belum dilampirkan.",
+      "date": "2026-12-02",
+      "author": "Bagas Wicaksono",
+      "status": "Tertunda",
+      "progress": 35,
+      "created": "2026-12-05T04:44:54.429Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-010] Progres - [UJI-IN-02] Pemeriksaan perubahan data pemegang polis",
+        "body": "[UJI-IN-02] Pemeriksaan perubahan data pemegang polis\nKategori: In Proses\nPembaruan: Progres oleh Bagas Wicaksono\nTanggal: 2026-12-02\nStatus: Tertunda (35%)\nFormulir diterima. Proses tertunda karena bukti alamat belum dilampirkan."
+      }
+    },
+    {
+      "id": "11c0ab88-9cf5-4f3e-82b8-38b1c55eaa0f",
+      "task_id": 11,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-27",
+      "author": "Lintang Maulida",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.436Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-011] Progres - [UJI-IN-03] Validasi pengajuan perubahan penerima manfaat",
+        "body": "[UJI-IN-03] Validasi pengajuan perubahan penerima manfaat\nKategori: In Proses\nPembaruan: Progres oleh Lintang Maulida\nTanggal: 2026-11-27\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "fc52b411-11c7-421d-88ef-9f669bdd108e",
+      "task_id": 11,
+      "type": "Instruksi",
+      "note": "Arsipkan formulir dan bukti persetujuan pada folder polis.",
+      "date": "2026-11-28",
+      "author": "Lintang Maulida",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.438Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-011] Instruksi - [UJI-IN-03] Validasi pengajuan perubahan penerima manfaat",
+        "body": "[UJI-IN-03] Validasi pengajuan perubahan penerima manfaat\nKategori: In Proses\nPembaruan: Instruksi oleh Lintang Maulida\nTanggal: 2026-11-28\nStatus: Berjalan (15%)\nArsipkan formulir dan bukti persetujuan pada folder polis."
+      }
+    },
+    {
+      "id": "9f4c6b4a-a117-42b2-8f42-35ea0557f79a",
+      "task_id": 11,
+      "type": "Progres",
+      "note": "Formulir dan lampiran lengkap. Persetujuan telah dicatat di sistem.",
+      "date": "2026-12-01",
+      "author": "Bagas Wicaksono",
+      "status": "Selesai",
+      "progress": 100,
+      "created": "2026-12-05T04:44:54.440Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "lintang.maulida@example.test"
+        ],
+        "subject": "[AK-011] Progres - [UJI-IN-03] Validasi pengajuan perubahan penerima manfaat",
+        "body": "[UJI-IN-03] Validasi pengajuan perubahan penerima manfaat\nKategori: In Proses\nPembaruan: Progres oleh Bagas Wicaksono\nTanggal: 2026-12-01\nStatus: Selesai (100%)\nTanggal finish: 2026-12-02\nFormulir dan lampiran lengkap. Persetujuan telah dicatat di sistem."
+      }
+    },
+    {
+      "id": "7767cf72-724a-47ba-90a8-fc4f20fa498b",
+      "task_id": 12,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-28",
+      "author": "Bagas Wicaksono",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.446Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-012] Progres - [UJI-OUT-01] Distribusi dokumen polis ke cabang Bandung",
+        "body": "[UJI-OUT-01] Distribusi dokumen polis ke cabang Bandung\nKategori: Out Proses\nPembaruan: Progres oleh Bagas Wicaksono\nTanggal: 2026-11-28\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "142d7b45-9031-4330-8953-1e38cb5b3a54",
+      "task_id": 12,
+      "type": "Instruksi",
+      "note": "Cocokkan jumlah paket dengan daftar kirim sebelum serah terima.",
+      "date": "2026-11-29",
+      "author": "Bagas Wicaksono",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.451Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-012] Instruksi - [UJI-OUT-01] Distribusi dokumen polis ke cabang Bandung",
+        "body": "[UJI-OUT-01] Distribusi dokumen polis ke cabang Bandung\nKategori: Out Proses\nPembaruan: Instruksi oleh Bagas Wicaksono\nTanggal: 2026-11-29\nStatus: Berjalan (15%)\nCocokkan jumlah paket dengan daftar kirim sebelum serah terima."
+      }
+    },
+    {
+      "id": "557f0ddd-f78f-4093-8b98-3a9aef3f193f",
+      "task_id": 12,
+      "type": "Progres",
+      "note": "Delapan dokumen telah diperiksa. Nomor resi akan dicatat setelah penjemputan.",
+      "date": "2026-12-02",
+      "author": "Rara Kusumadewi",
+      "status": "Berjalan",
+      "progress": 65,
+      "created": "2026-12-05T04:44:54.453Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-012] Progres - [UJI-OUT-01] Distribusi dokumen polis ke cabang Bandung",
+        "body": "[UJI-OUT-01] Distribusi dokumen polis ke cabang Bandung\nKategori: Out Proses\nPembaruan: Progres oleh Rara Kusumadewi\nTanggal: 2026-12-02\nStatus: Berjalan (65%)\nDelapan dokumen telah diperiksa. Nomor resi akan dicatat setelah penjemputan."
+      }
+    },
+    {
+      "id": "f8cbee89-5f6e-4c5f-ab0e-672df0116ca8",
+      "task_id": 13,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-27",
+      "author": "Bagas Wicaksono",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.458Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-013] Progres - [UJI-OUT-02] Pengiriman surat perubahan manfaat",
+        "body": "[UJI-OUT-02] Pengiriman surat perubahan manfaat\nKategori: Out Proses\nPembaruan: Progres oleh Bagas Wicaksono\nTanggal: 2026-11-27\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "cb3bcf6c-ce64-49a4-bee4-efe3a3f7193f",
+      "task_id": 13,
+      "type": "Instruksi",
+      "note": "Hubungi tim cabang untuk mengonfirmasi alamat tujuan.",
+      "date": "2026-11-28",
+      "author": "Bagas Wicaksono",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.460Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-013] Instruksi - [UJI-OUT-02] Pengiriman surat perubahan manfaat",
+        "body": "[UJI-OUT-02] Pengiriman surat perubahan manfaat\nKategori: Out Proses\nPembaruan: Instruksi oleh Bagas Wicaksono\nTanggal: 2026-11-28\nStatus: Berjalan (15%)\nHubungi tim cabang untuk mengonfirmasi alamat tujuan."
+      }
+    },
+    {
+      "id": "be3ea9d1-7c40-43d7-b915-8f9cc39a60d7",
+      "task_id": 13,
+      "type": "Progres",
+      "note": "Surat siap dikirim. Pengiriman ditunda sambil menunggu konfirmasi alamat.",
+      "date": "2026-12-01",
+      "author": "Rara Kusumadewi",
+      "status": "Tertunda",
+      "progress": 35,
+      "created": "2026-12-05T04:44:54.462Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-013] Progres - [UJI-OUT-02] Pengiriman surat perubahan manfaat",
+        "body": "[UJI-OUT-02] Pengiriman surat perubahan manfaat\nKategori: Out Proses\nPembaruan: Progres oleh Rara Kusumadewi\nTanggal: 2026-12-01\nStatus: Tertunda (35%)\nSurat siap dikirim. Pengiriman ditunda sambil menunggu konfirmasi alamat."
+      }
+    },
+    {
+      "id": "3ea75663-875a-4fd4-8339-7f3fc3add322",
+      "task_id": 14,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-26",
+      "author": "Bagas Wicaksono",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.468Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-014] Progres - [UJI-OUT-03] Serah terima bundel polis ke cabang Semarang",
+        "body": "[UJI-OUT-03] Serah terima bundel polis ke cabang Semarang\nKategori: Out Proses\nPembaruan: Progres oleh Bagas Wicaksono\nTanggal: 2026-11-26\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "61b0f8bd-0ddb-4ea0-ae23-92b8b37c11b7",
+      "task_id": 14,
+      "type": "Instruksi",
+      "note": "Periksa bahwa bukti penerimaan mencantumkan tanggal dan nama penerima.",
+      "date": "2026-11-27",
+      "author": "Bagas Wicaksono",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.470Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-014] Instruksi - [UJI-OUT-03] Serah terima bundel polis ke cabang Semarang",
+        "body": "[UJI-OUT-03] Serah terima bundel polis ke cabang Semarang\nKategori: Out Proses\nPembaruan: Instruksi oleh Bagas Wicaksono\nTanggal: 2026-11-27\nStatus: Berjalan (15%)\nPeriksa bahwa bukti penerimaan mencantumkan tanggal dan nama penerima."
+      }
+    },
+    {
+      "id": "08b8dea4-f89f-44fc-9d63-4cb790c885b9",
+      "task_id": 14,
+      "type": "Progres",
+      "note": "Bundel diterima cabang. Bukti serah terima telah diarsipkan.",
+      "date": "2026-11-30",
+      "author": "Rara Kusumadewi",
+      "status": "Selesai",
+      "progress": 100,
+      "created": "2026-12-05T04:44:54.472Z",
+      "mail": {
+        "recipients": [
+          "bagas.wicaksono@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-014] Progres - [UJI-OUT-03] Serah terima bundel polis ke cabang Semarang",
+        "body": "[UJI-OUT-03] Serah terima bundel polis ke cabang Semarang\nKategori: Out Proses\nPembaruan: Progres oleh Rara Kusumadewi\nTanggal: 2026-11-30\nStatus: Selesai (100%)\nTanggal finish: 2026-12-01\nBundel diterima cabang. Bukti serah terima telah diarsipkan."
+      }
+    },
+    {
+      "id": "a8ba7a90-a9e6-4386-95e5-f7491d1ed1d1",
+      "task_id": 15,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-27",
+      "author": "Rara Kusumadewi",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.477Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-015] Progres - [UJI-SUR-01] Verifikasi berkas surrender polis",
+        "body": "[UJI-SUR-01] Verifikasi berkas surrender polis\nKategori: Surrender Polis\nPembaruan: Progres oleh Rara Kusumadewi\nTanggal: 2026-11-27\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "d364c9a3-9ad9-4380-ac7e-1610cca385f4",
+      "task_id": 15,
+      "type": "Instruksi",
+      "note": "Cocokkan nama rekening tujuan dengan nama pemegang polis.",
+      "date": "2026-11-28",
+      "author": "Rara Kusumadewi",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.479Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-015] Instruksi - [UJI-SUR-01] Verifikasi berkas surrender polis",
+        "body": "[UJI-SUR-01] Verifikasi berkas surrender polis\nKategori: Surrender Polis\nPembaruan: Instruksi oleh Rara Kusumadewi\nTanggal: 2026-11-28\nStatus: Berjalan (15%)\nCocokkan nama rekening tujuan dengan nama pemegang polis."
+      }
+    },
+    {
+      "id": "a6ea8328-d68a-4142-bc75-4936de04e3ce",
+      "task_id": 15,
+      "type": "Progres",
+      "note": "Formulir dan identitas sesuai. Rekening tujuan sedang diverifikasi.",
+      "date": "2026-12-01",
+      "author": "Arif Mahendra",
+      "status": "Berjalan",
+      "progress": 65,
+      "created": "2026-12-05T04:44:54.481Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-015] Progres - [UJI-SUR-01] Verifikasi berkas surrender polis",
+        "body": "[UJI-SUR-01] Verifikasi berkas surrender polis\nKategori: Surrender Polis\nPembaruan: Progres oleh Arif Mahendra\nTanggal: 2026-12-01\nStatus: Berjalan (65%)\nFormulir dan identitas sesuai. Rekening tujuan sedang diverifikasi."
+      }
+    },
+    {
+      "id": "6553e0f0-3ffb-4508-8ef4-7f9112525627",
+      "task_id": 16,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-26",
+      "author": "Rara Kusumadewi",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.487Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-016] Progres - [UJI-SUR-02] Kelengkapan rekening pencairan surrender",
+        "body": "[UJI-SUR-02] Kelengkapan rekening pencairan surrender\nKategori: Surrender Polis\nPembaruan: Progres oleh Rara Kusumadewi\nTanggal: 2026-11-26\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "23ee9992-c0b2-44ba-aa72-62e1731563e9",
+      "task_id": 16,
+      "type": "Instruksi",
+      "note": "Hubungi nasabah melalui kanal internal dan minta bukti rekening yang mutakhir.",
+      "date": "2026-11-27",
+      "author": "Rara Kusumadewi",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.489Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-016] Instruksi - [UJI-SUR-02] Kelengkapan rekening pencairan surrender",
+        "body": "[UJI-SUR-02] Kelengkapan rekening pencairan surrender\nKategori: Surrender Polis\nPembaruan: Instruksi oleh Rara Kusumadewi\nTanggal: 2026-11-27\nStatus: Berjalan (15%)\nHubungi nasabah melalui kanal internal dan minta bukti rekening yang mutakhir."
+      }
+    },
+    {
+      "id": "0f7eb703-3752-4c3d-a818-6333ab7f1c08",
+      "task_id": 16,
+      "type": "Progres",
+      "note": "Verifikasi tertunda karena nama rekening berbeda. Menunggu bukti rekening terbaru.",
+      "date": "2026-11-30",
+      "author": "Arif Mahendra",
+      "status": "Tertunda",
+      "progress": 35,
+      "created": "2026-12-05T04:44:54.491Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-016] Progres - [UJI-SUR-02] Kelengkapan rekening pencairan surrender",
+        "body": "[UJI-SUR-02] Kelengkapan rekening pencairan surrender\nKategori: Surrender Polis\nPembaruan: Progres oleh Arif Mahendra\nTanggal: 2026-11-30\nStatus: Tertunda (35%)\nVerifikasi tertunda karena nama rekening berbeda. Menunggu bukti rekening terbaru."
+      }
+    },
+    {
+      "id": "fea8f96c-94cf-4eb0-93d8-59424e69f8bb",
+      "task_id": 17,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-25",
+      "author": "Rara Kusumadewi",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.495Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-017] Progres - [UJI-SUR-03] Penyelesaian pencairan surrender",
+        "body": "[UJI-SUR-03] Penyelesaian pencairan surrender\nKategori: Surrender Polis\nPembaruan: Progres oleh Rara Kusumadewi\nTanggal: 2026-11-25\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "ebca6ccd-3166-4001-a664-e8adc8f45879",
+      "task_id": 17,
+      "type": "Instruksi",
+      "note": "Tutup pengajuan setelah bukti pencairan diarsipkan.",
+      "date": "2026-11-26",
+      "author": "Rara Kusumadewi",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.498Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-017] Instruksi - [UJI-SUR-03] Penyelesaian pencairan surrender",
+        "body": "[UJI-SUR-03] Penyelesaian pencairan surrender\nKategori: Surrender Polis\nPembaruan: Instruksi oleh Rara Kusumadewi\nTanggal: 2026-11-26\nStatus: Berjalan (15%)\nTutup pengajuan setelah bukti pencairan diarsipkan."
+      }
+    },
+    {
+      "id": "37f3e0cc-9eea-44c9-b9fa-70517f1ac0ed",
+      "task_id": 17,
+      "type": "Progres",
+      "note": "Pencairan telah dikonfirmasi. Bukti transaksi dan hasil verifikasi tersimpan.",
+      "date": "2026-11-29",
+      "author": "Arif Mahendra",
+      "status": "Selesai",
+      "progress": 100,
+      "created": "2026-12-05T04:44:54.500Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "rara.kusumadewi@example.test"
+        ],
+        "subject": "[AK-017] Progres - [UJI-SUR-03] Penyelesaian pencairan surrender",
+        "body": "[UJI-SUR-03] Penyelesaian pencairan surrender\nKategori: Surrender Polis\nPembaruan: Progres oleh Arif Mahendra\nTanggal: 2026-11-29\nStatus: Selesai (100%)\nTanggal finish: 2026-11-30\nPencairan telah dikonfirmasi. Bukti transaksi dan hasil verifikasi tersimpan."
+      }
+    },
+    {
+      "id": "ced8bbe1-81b6-4155-b1b1-2ff24ecdb26b",
+      "task_id": 18,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-26",
+      "author": "Arif Mahendra",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.505Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-018] Progres - [UJI-PST-01] Konfirmasi jadwal penerbitan polis",
+        "body": "[UJI-PST-01] Konfirmasi jadwal penerbitan polis\nKategori: Follow-up Kantor Pusat\nPembaruan: Progres oleh Arif Mahendra\nTanggal: 2026-11-26\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "653ce24f-d801-463a-b34a-632c25acb8ac",
+      "task_id": 18,
+      "type": "Instruksi",
+      "note": "Perbarui jadwal cabang setelah pusat memberikan tanggal pasti.",
+      "date": "2026-11-27",
+      "author": "Arif Mahendra",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.507Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-018] Instruksi - [UJI-PST-01] Konfirmasi jadwal penerbitan polis",
+        "body": "[UJI-PST-01] Konfirmasi jadwal penerbitan polis\nKategori: Follow-up Kantor Pusat\nPembaruan: Instruksi oleh Arif Mahendra\nTanggal: 2026-11-27\nStatus: Berjalan (15%)\nPerbarui jadwal cabang setelah pusat memberikan tanggal pasti."
+      }
+    },
+    {
+      "id": "27dde8bd-8d55-46c7-9930-b82bf4f367a5",
+      "task_id": 18,
+      "type": "Follow-up",
+      "note": "Mohon konfirmasi target tanggal penerbitan batch POL-UJI-401 dan informasikan bila ada dokumen tambahan.",
+      "date": "2026-11-28",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.509Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "kantor.pusat@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-018] Follow-up - [UJI-PST-01] Konfirmasi jadwal penerbitan polis",
+        "body": "[UJI-PST-01] Konfirmasi jadwal penerbitan polis\nKategori: Follow-up Kantor Pusat\nPembaruan: Follow-up oleh Sinta Prameswari\nTanggal: 2026-11-28\nStatus: Berjalan (15%)\nMohon konfirmasi target tanggal penerbitan batch POL-UJI-401 dan informasikan bila ada dokumen tambahan."
+      }
+    },
+    {
+      "id": "c9098c73-1c22-410a-bd2b-3b0cc3c308df",
+      "task_id": 18,
+      "type": "Progres",
+      "note": "Tiket diterima kantor pusat. Jadwal sementara sedang diperiksa.",
+      "date": "2026-11-30",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 65,
+      "created": "2026-12-05T04:44:54.511Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-018] Progres - [UJI-PST-01] Konfirmasi jadwal penerbitan polis",
+        "body": "[UJI-PST-01] Konfirmasi jadwal penerbitan polis\nKategori: Follow-up Kantor Pusat\nPembaruan: Progres oleh Sinta Prameswari\nTanggal: 2026-11-30\nStatus: Berjalan (65%)\nTiket diterima kantor pusat. Jadwal sementara sedang diperiksa."
+      }
+    },
+    {
+      "id": "9ca0b838-3a03-464f-bf4e-64b9eb1e6646",
+      "task_id": 19,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-25",
+      "author": "Arif Mahendra",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.517Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-019] Progres - [UJI-PST-02] Eskalasi persetujuan koreksi data polis",
+        "body": "[UJI-PST-02] Eskalasi persetujuan koreksi data polis\nKategori: Follow-up Kantor Pusat\nPembaruan: Progres oleh Arif Mahendra\nTanggal: 2026-11-25\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "3502fdc2-cc01-470d-ac09-82775b3931d8",
+      "task_id": 19,
+      "type": "Instruksi",
+      "note": "Jika belum ada tanggapan dalam dua hari kerja, catat reminder pada tiket.",
+      "date": "2026-11-26",
+      "author": "Arif Mahendra",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.519Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-019] Instruksi - [UJI-PST-02] Eskalasi persetujuan koreksi data polis",
+        "body": "[UJI-PST-02] Eskalasi persetujuan koreksi data polis\nKategori: Follow-up Kantor Pusat\nPembaruan: Instruksi oleh Arif Mahendra\nTanggal: 2026-11-26\nStatus: Berjalan (15%)\nJika belum ada tanggapan dalam dua hari kerja, catat reminder pada tiket."
+      }
+    },
+    {
+      "id": "aef22fd3-4afd-42f3-b1b2-e5ea2c955a63",
+      "task_id": 19,
+      "type": "Follow-up",
+      "note": "Mohon info status pemeriksaan tiket PUS-UJI-402 dan estimasi tanggal persetujuan.",
+      "date": "2026-11-27",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.521Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "kantor.pusat@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-019] Follow-up - [UJI-PST-02] Eskalasi persetujuan koreksi data polis",
+        "body": "[UJI-PST-02] Eskalasi persetujuan koreksi data polis\nKategori: Follow-up Kantor Pusat\nPembaruan: Follow-up oleh Sinta Prameswari\nTanggal: 2026-11-27\nStatus: Berjalan (15%)\nMohon info status pemeriksaan tiket PUS-UJI-402 dan estimasi tanggal persetujuan."
+      }
+    },
+    {
+      "id": "e140439a-f5e6-4041-8570-f9daeee00ab8",
+      "task_id": 19,
+      "type": "Progres",
+      "note": "Berkas sudah dikirim. Penyelesaian tertunda sambil menunggu persetujuan pusat.",
+      "date": "2026-11-29",
+      "author": "Sinta Prameswari",
+      "status": "Tertunda",
+      "progress": 35,
+      "created": "2026-12-05T04:44:54.523Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-019] Progres - [UJI-PST-02] Eskalasi persetujuan koreksi data polis",
+        "body": "[UJI-PST-02] Eskalasi persetujuan koreksi data polis\nKategori: Follow-up Kantor Pusat\nPembaruan: Progres oleh Sinta Prameswari\nTanggal: 2026-11-29\nStatus: Tertunda (35%)\nBerkas sudah dikirim. Penyelesaian tertunda sambil menunggu persetujuan pusat."
+      }
+    },
+    {
+      "id": "fcfe9579-2cb1-40fb-999e-5dfb84594c9c",
+      "task_id": 20,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-24",
+      "author": "Arif Mahendra",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.528Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-020] Progres - [UJI-PST-03] Konfirmasi keputusan koreksi premi",
+        "body": "[UJI-PST-03] Konfirmasi keputusan koreksi premi\nKategori: Follow-up Kantor Pusat\nPembaruan: Progres oleh Arif Mahendra\nTanggal: 2026-11-24\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "936e85fe-40a7-4413-a869-9607ea9bd854",
+      "task_id": 20,
+      "type": "Instruksi",
+      "note": "Simpan jawaban pusat bersama lembar perhitungan akhir.",
+      "date": "2026-11-25",
+      "author": "Arif Mahendra",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.530Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-020] Instruksi - [UJI-PST-03] Konfirmasi keputusan koreksi premi",
+        "body": "[UJI-PST-03] Konfirmasi keputusan koreksi premi\nKategori: Follow-up Kantor Pusat\nPembaruan: Instruksi oleh Arif Mahendra\nTanggal: 2026-11-25\nStatus: Berjalan (15%)\nSimpan jawaban pusat bersama lembar perhitungan akhir."
+      }
+    },
+    {
+      "id": "25c755cd-0c68-44eb-bee9-f6ead7204cea",
+      "task_id": 20,
+      "type": "Follow-up",
+      "note": "Mohon konfirmasi nomor referensi keputusan untuk tiket PUS-UJI-403 agar cabang dapat menutup pekerjaan.",
+      "date": "2026-11-26",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.534Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "kantor.pusat@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-020] Follow-up - [UJI-PST-03] Konfirmasi keputusan koreksi premi",
+        "body": "[UJI-PST-03] Konfirmasi keputusan koreksi premi\nKategori: Follow-up Kantor Pusat\nPembaruan: Follow-up oleh Sinta Prameswari\nTanggal: 2026-11-26\nStatus: Berjalan (15%)\nMohon konfirmasi nomor referensi keputusan untuk tiket PUS-UJI-403 agar cabang dapat menutup pekerjaan."
+      }
+    },
+    {
+      "id": "809b01bb-e5b6-415d-8b67-ceb3ea0a9ba5",
+      "task_id": 20,
+      "type": "Progres",
+      "note": "Pusat menyetujui koreksi. Nomor referensi dan hasil tindak lanjut sudah dicatat.",
+      "date": "2026-11-28",
+      "author": "Sinta Prameswari",
+      "status": "Selesai",
+      "progress": 100,
+      "created": "2026-12-05T04:44:54.537Z",
+      "mail": {
+        "recipients": [
+          "arif.mahendra@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-020] Progres - [UJI-PST-03] Konfirmasi keputusan koreksi premi",
+        "body": "[UJI-PST-03] Konfirmasi keputusan koreksi premi\nKategori: Follow-up Kantor Pusat\nPembaruan: Progres oleh Sinta Prameswari\nTanggal: 2026-11-28\nStatus: Selesai (100%)\nTanggal finish: 2026-11-29\nPusat menyetujui koreksi. Nomor referensi dan hasil tindak lanjut sudah dicatat."
+      }
+    },
+    {
+      "id": "6c75adc8-6030-4020-9b46-7be8970a6644",
+      "task_id": 21,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-25",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.541Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-021] Progres - [UJI-SKD-01] Verifikasi lampiran berkas SKD",
+        "body": "[UJI-SKD-01] Verifikasi lampiran berkas SKD\nKategori: Pending SKD\nPembaruan: Progres oleh Sinta Prameswari\nTanggal: 2026-11-25\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "c0e5bac6-8c2a-49a2-a85b-fecea86dff12",
+      "task_id": 21,
+      "type": "Instruksi",
+      "note": "Periksa kesesuaian tanggal formulir dengan daftar dokumen.",
+      "date": "2026-11-26",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.543Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-021] Instruksi - [UJI-SKD-01] Verifikasi lampiran berkas SKD",
+        "body": "[UJI-SKD-01] Verifikasi lampiran berkas SKD\nKategori: Pending SKD\nPembaruan: Instruksi oleh Sinta Prameswari\nTanggal: 2026-11-26\nStatus: Berjalan (15%)\nPeriksa kesesuaian tanggal formulir dengan daftar dokumen."
+      }
+    },
+    {
+      "id": "06fe5f2f-dd97-4346-a8c8-643908f565c1",
+      "task_id": 21,
+      "type": "Progres",
+      "note": "Lampiran utama tersedia. Pemeriksaan tanda tangan masih berlangsung.",
+      "date": "2026-11-29",
+      "author": "Reza Adinata",
+      "status": "Berjalan",
+      "progress": 65,
+      "created": "2026-12-05T04:44:54.545Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-021] Progres - [UJI-SKD-01] Verifikasi lampiran berkas SKD",
+        "body": "[UJI-SKD-01] Verifikasi lampiran berkas SKD\nKategori: Pending SKD\nPembaruan: Progres oleh Reza Adinata\nTanggal: 2026-11-29\nStatus: Berjalan (65%)\nLampiran utama tersedia. Pemeriksaan tanda tangan masih berlangsung."
+      }
+    },
+    {
+      "id": "e14014fa-fc5d-42e8-9027-b19afec1f6a4",
+      "task_id": 22,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-24",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.551Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-022] Progres - [UJI-SKD-02] Menunggu dokumen pendukung SKD",
+        "body": "[UJI-SKD-02] Menunggu dokumen pendukung SKD\nKategori: Pending SKD\nPembaruan: Progres oleh Sinta Prameswari\nTanggal: 2026-11-24\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "dd5cada3-6ed7-468a-a228-370442ef5a0d",
+      "task_id": 22,
+      "type": "Instruksi",
+      "note": "Minta cabang mengirim dokumen bertanda tangan dan masukkan nomor referensinya.",
+      "date": "2026-11-25",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.553Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-022] Instruksi - [UJI-SKD-02] Menunggu dokumen pendukung SKD",
+        "body": "[UJI-SKD-02] Menunggu dokumen pendukung SKD\nKategori: Pending SKD\nPembaruan: Instruksi oleh Sinta Prameswari\nTanggal: 2026-11-25\nStatus: Berjalan (15%)\nMinta cabang mengirim dokumen bertanda tangan dan masukkan nomor referensinya."
+      }
+    },
+    {
+      "id": "8c321309-c63c-4e29-9da0-203d79d275bc",
+      "task_id": 22,
+      "type": "Progres",
+      "note": "Berkas tertunda sambil menunggu lampiran bertanda tangan dari cabang.",
+      "date": "2026-11-28",
+      "author": "Reza Adinata",
+      "status": "Tertunda",
+      "progress": 35,
+      "created": "2026-12-05T04:44:54.555Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-022] Progres - [UJI-SKD-02] Menunggu dokumen pendukung SKD",
+        "body": "[UJI-SKD-02] Menunggu dokumen pendukung SKD\nKategori: Pending SKD\nPembaruan: Progres oleh Reza Adinata\nTanggal: 2026-11-28\nStatus: Tertunda (35%)\nBerkas tertunda sambil menunggu lampiran bertanda tangan dari cabang."
+      }
+    },
+    {
+      "id": "aa74cc2a-27f3-460f-9f64-ae68e613f8f3",
+      "task_id": 23,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-23",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.560Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-023] Progres - [UJI-SKD-03] Penutupan pending dokumen SKD",
+        "body": "[UJI-SKD-03] Penutupan pending dokumen SKD\nKategori: Pending SKD\nPembaruan: Progres oleh Sinta Prameswari\nTanggal: 2026-11-23\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "a1a1c8c9-8fbb-46b2-8d11-1b7eda3abd38",
+      "task_id": 23,
+      "type": "Instruksi",
+      "note": "Tandai daftar pemeriksaan SKD sebagai lengkap.",
+      "date": "2026-11-24",
+      "author": "Sinta Prameswari",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.563Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-023] Instruksi - [UJI-SKD-03] Penutupan pending dokumen SKD",
+        "body": "[UJI-SKD-03] Penutupan pending dokumen SKD\nKategori: Pending SKD\nPembaruan: Instruksi oleh Sinta Prameswari\nTanggal: 2026-11-24\nStatus: Berjalan (15%)\nTandai daftar pemeriksaan SKD sebagai lengkap."
+      }
+    },
+    {
+      "id": "5f3d137e-dfc7-485c-b2d4-d9fd98363a42",
+      "task_id": 23,
+      "type": "Progres",
+      "note": "Lampiran sudah lengkap dan pengajuan SKD disetujui. Berkas diarsipkan.",
+      "date": "2026-11-27",
+      "author": "Reza Adinata",
+      "status": "Selesai",
+      "progress": 100,
+      "created": "2026-12-05T04:44:54.566Z",
+      "mail": {
+        "recipients": [
+          "reza.adinata@example.test",
+          "sinta.prameswari@example.test"
+        ],
+        "subject": "[AK-023] Progres - [UJI-SKD-03] Penutupan pending dokumen SKD",
+        "body": "[UJI-SKD-03] Penutupan pending dokumen SKD\nKategori: Pending SKD\nPembaruan: Progres oleh Reza Adinata\nTanggal: 2026-11-27\nStatus: Selesai (100%)\nTanggal finish: 2026-11-28\nLampiran sudah lengkap dan pengajuan SKD disetujui. Berkas diarsipkan."
+      }
+    },
+    {
+      "id": "dbf68b07-88cd-4e88-87ce-dbdccab7dbe5",
+      "task_id": 24,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-24",
+      "author": "Reza Adinata",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.573Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-024] Progres - [UJI-KEU-01] Rekonsiliasi setoran premi cabang",
+        "body": "[UJI-KEU-01] Rekonsiliasi setoran premi cabang\nKategori: Pending Finansial\nPembaruan: Progres oleh Reza Adinata\nTanggal: 2026-11-24\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "c37cfbb5-a9ea-4d3f-9878-c7138bd25c96",
+      "task_id": 24,
+      "type": "Instruksi",
+      "note": "Minta tim cabang mencantumkan nomor referensi lengkap untuk kedua transaksi.",
+      "date": "2026-11-25",
+      "author": "Reza Adinata",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.575Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-024] Instruksi - [UJI-KEU-01] Rekonsiliasi setoran premi cabang",
+        "body": "[UJI-KEU-01] Rekonsiliasi setoran premi cabang\nKategori: Pending Finansial\nPembaruan: Instruksi oleh Reza Adinata\nTanggal: 2026-11-25\nStatus: Berjalan (15%)\nMinta tim cabang mencantumkan nomor referensi lengkap untuk kedua transaksi."
+      }
+    },
+    {
+      "id": "93d8525c-f019-4553-acf7-6b0dd7660a7c",
+      "task_id": 24,
+      "type": "Progres",
+      "note": "Sebagian setoran sudah cocok. Dua referensi transaksi masih diperiksa.",
+      "date": "2026-11-28",
+      "author": "Lintang Maulida",
+      "status": "Berjalan",
+      "progress": 65,
+      "created": "2026-12-05T04:44:54.578Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-024] Progres - [UJI-KEU-01] Rekonsiliasi setoran premi cabang",
+        "body": "[UJI-KEU-01] Rekonsiliasi setoran premi cabang\nKategori: Pending Finansial\nPembaruan: Progres oleh Lintang Maulida\nTanggal: 2026-11-28\nStatus: Berjalan (65%)\nSebagian setoran sudah cocok. Dua referensi transaksi masih diperiksa."
+      }
+    },
+    {
+      "id": "6a7df870-4dc0-4ab2-865a-3951a0de7f9b",
+      "task_id": 25,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-23",
+      "author": "Reza Adinata",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.582Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-025] Progres - [UJI-KEU-02] Penelusuran selisih pembayaran premi",
+        "body": "[UJI-KEU-02] Penelusuran selisih pembayaran premi\nKategori: Pending Finansial\nPembaruan: Progres oleh Reza Adinata\nTanggal: 2026-11-23\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "7b9ff704-4197-4b85-a81c-401716b32d2f",
+      "task_id": 25,
+      "type": "Instruksi",
+      "note": "Tahan penutupan rekonsiliasi sampai bukti transfer diperiksa.",
+      "date": "2026-11-24",
+      "author": "Reza Adinata",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.585Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-025] Instruksi - [UJI-KEU-02] Penelusuran selisih pembayaran premi",
+        "body": "[UJI-KEU-02] Penelusuran selisih pembayaran premi\nKategori: Pending Finansial\nPembaruan: Instruksi oleh Reza Adinata\nTanggal: 2026-11-24\nStatus: Berjalan (15%)\nTahan penutupan rekonsiliasi sampai bukti transfer diperiksa."
+      }
+    },
+    {
+      "id": "766adc05-021f-43f5-b294-912f23c64563",
+      "task_id": 25,
+      "type": "Progres",
+      "note": "Selisih telah diidentifikasi. Rekonsiliasi tertunda karena bukti transfer belum diterima.",
+      "date": "2026-11-27",
+      "author": "Lintang Maulida",
+      "status": "Tertunda",
+      "progress": 35,
+      "created": "2026-12-05T04:44:54.587Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-025] Progres - [UJI-KEU-02] Penelusuran selisih pembayaran premi",
+        "body": "[UJI-KEU-02] Penelusuran selisih pembayaran premi\nKategori: Pending Finansial\nPembaruan: Progres oleh Lintang Maulida\nTanggal: 2026-11-27\nStatus: Tertunda (35%)\nSelisih telah diidentifikasi. Rekonsiliasi tertunda karena bukti transfer belum diterima."
+      }
+    },
+    {
+      "id": "52da4663-4c25-4c2b-8115-3d07883515b8",
+      "task_id": 26,
+      "type": "Progres",
+      "note": "Berkas awal diterima dan pemeriksaan pekerjaan dimulai.",
+      "date": "2026-11-22",
+      "author": "Reza Adinata",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.592Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-026] Progres - [UJI-KEU-03] Penutupan rekonsiliasi transfer premi",
+        "body": "[UJI-KEU-03] Penutupan rekonsiliasi transfer premi\nKategori: Pending Finansial\nPembaruan: Progres oleh Reza Adinata\nTanggal: 2026-11-22\nStatus: Berjalan (15%)\nBerkas awal diterima dan pemeriksaan pekerjaan dimulai."
+      }
+    },
+    {
+      "id": "ee154f9c-0d2a-4ec5-aadd-2927af27dfc6",
+      "task_id": 26,
+      "type": "Instruksi",
+      "note": "Simpan ringkasan rekonsiliasi dan bukti koreksi pada folder periode.",
+      "date": "2026-11-23",
+      "author": "Reza Adinata",
+      "status": "Berjalan",
+      "progress": 15,
+      "created": "2026-12-05T04:44:54.594Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-026] Instruksi - [UJI-KEU-03] Penutupan rekonsiliasi transfer premi",
+        "body": "[UJI-KEU-03] Penutupan rekonsiliasi transfer premi\nKategori: Pending Finansial\nPembaruan: Instruksi oleh Reza Adinata\nTanggal: 2026-11-23\nStatus: Berjalan (15%)\nSimpan ringkasan rekonsiliasi dan bukti koreksi pada folder periode."
+      }
+    },
+    {
+      "id": "21974a8b-90db-4fb9-92a6-73fb1d304129",
+      "task_id": 26,
+      "type": "Progres",
+      "note": "Seluruh transaksi cocok. Koreksi dibukukan dan bukti diperiksa.",
+      "date": "2026-11-26",
+      "author": "Lintang Maulida",
+      "status": "Selesai",
+      "progress": 100,
+      "created": "2026-12-05T04:44:54.596Z",
+      "mail": {
+        "recipients": [
+          "lintang.maulida@example.test",
+          "reza.adinata@example.test"
+        ],
+        "subject": "[AK-026] Progres - [UJI-KEU-03] Penutupan rekonsiliasi transfer premi",
+        "body": "[UJI-KEU-03] Penutupan rekonsiliasi transfer premi\nKategori: Pending Finansial\nPembaruan: Progres oleh Lintang Maulida\nTanggal: 2026-11-26\nStatus: Selesai (100%)\nTanggal finish: 2026-11-27\nSeluruh transaksi cocok. Koreksi dibukukan dan bukti diperiksa."
+      }
+    },
+    {
+      "id": "5c7ca56f-f104-4778-acd1-a9b57d4e4383",
+      "task_id": 27,
+      "type": "Progres",
+      "note": "masih berjalan",
+      "date": "2026-12-02",
+      "author": "Amelia Sari",
+      "status": "Berjalan",
+      "progress": 50,
+      "created": "2026-12-05T04:50:48.477Z",
+      "mail": {
+        "recipients": [
+          "amelia@example.test"
+        ],
+        "subject": "[AK-027] Progres - data Nasabah",
+        "body": "data Nasabah\nKategori: In Proses\nPembaruan: Progres oleh Amelia Sari\nTanggal: 2026-12-02\nStatus: Berjalan (50%)\nmasih berjalan"
+      }
+    }
+  ]
+}

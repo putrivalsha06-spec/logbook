@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f4f7f5;
+  --bg-surface: #ffffff;
+  --bg-sidebar: #103b36;
+  --bg-sidebar-elevated: #164942;
+  --border-subtle: #dce7e1;
+  --border-strong: #c2d4ca;
+  --text-ink: #132a23;
+  --text-muted: #556b63;
+  --brand-accent: #1e7356;
+  --brand-accent-hover: #175c45;
+  --danger: #b42318;
+  --danger-bg: #fef3f2;
+  --danger-border: #fecdca;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-ink);
+    font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: var(--brand-accent);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
